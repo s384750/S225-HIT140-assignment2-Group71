@@ -1,0 +1,17 @@
+T-test Food Availability (Summer vs Autumn):
+T-statistic: -0.5394607547789221
+P-value: 0.5902513534333698
+No significant difference in food availability between Summer and Autumn.
+
+T-test Risk (Summer vs Autumn):
+T-statistic: 1.8343, P-value: 0.0680
+No significant difference in risk-taking between summer and autumn.
+
+T-test Summer (Low vs High rat presence):
+T-statistic: -0.1460031906491964, P-value: 0.8842943434765821
+No significant difference in Summer.
+
+T-test Autumn (Low vs High rat presence):
+T-statistic: -1.4609157192398177, P-value: 0.1446692762174161
+No significant difference in Autumn.
+
